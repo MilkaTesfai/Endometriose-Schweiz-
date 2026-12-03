@@ -1,4 +1,4 @@
-# Geburtenraten in der Schweiz
+# Geburtenraten weltweit
 Am Projekt arbeiten
 - Lava Muhamed (muhamlav@students.zhaw.ch)
 - Milka Tesfai (tesfamil@students.zhaw.ch)
