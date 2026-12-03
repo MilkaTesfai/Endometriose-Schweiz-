@@ -9,6 +9,7 @@ In diesem Projekt untersuchen wir die Geburtenentwicklung in der Schweiz anhand 
 
 # Fragestellung:
 Wie entwickelt sich die Geburtenrate in der Schweiz und welche Faktoren könnten dahinterstecken?
-# Quelle
+Quelle
 https://ourworldindata.org/grapher/children-born-per-woman?country=~CHE
-
+# 1. Daten importieren
+- 
