@@ -5,10 +5,10 @@ Am Projekt arbeiten
 - Shaumya Kandeepan ( kandesha@students.zhaw.ch)
 
 # Projektidee
-Dieses Repository beschäftigt sich mit Endometriose in der Schweiz. Es behandelt Symptome, Diagnostik, Behandlungsmöglichkeiten sowie die Herausforderungen im Schweizer Gesundheitssystem und soll das Bewusstsein für diese Erkrankung schärfen.
+In diesem Projekt untersuchen wir die Geburtenentwicklung in der Schweiz anhand von statistischen Daten. Wir analysieren Trends, vergleichen verschiedene Zeiträume und visualisieren die Ergebnisse, um einen besseren Einblick in die demografische Entwicklung unseres Landes zu erhalten.
 
 
 
 
 # Fragestellung:
-Welche Herausforderungen erleben Frauen mit Endometriose im Schweizer Gesundheitssystem?
+Wie entwickelt sich die Geburtenrate in der Schweiz und welche Faktoren könnten dahinterstecken?
