@@ -11,16 +11,4 @@ In diesem Projekt untersuchen wir die Geburtenentwicklung anhand von statistisch
 Wie entwickelt sich die Geburtenrate und welche Faktoren könnten dahinterstecken?
 Quelle
 https://ourworldindata.org/grapher/children-born-per-woman?country=~CHE
-# 1. Daten importieren
-- Die Daten stammen als CSV-Datei von _Our World in Data_ und sind bereits im Long-Format.
-- Beim Import werden kurze, sprechende Spaltennamen vergeben.
-In [1]:
-import pandas as pd
-from matplotlib import pyplot as plt
-In [2]:
-# loading the data
-df = pd.read_csv('life-expectancy.csv', skiprows=1,
-                 names=['Gebiet','Code','Jahr','Geburtenrate']) 
-df.head()
-Out [2]:
 
